@@ -1,0 +1,7 @@
+{
+  "nombre": "Survival Fabric",
+  "minecraft": "1.20.1",
+  "loader": "fabric",
+  "version_loader": "0.16.14",
+  "ram_gb": 4
+}
